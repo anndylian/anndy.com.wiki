@@ -38,23 +38,3 @@ Both Professor Park and Anndy have gone a long way. They are the core members of
 Anndy is also the founder, investor, advisor, author and board member to several other companies in Asia and Europe. Being a strong believer in EOS, Anndy believes that EOS will solve existing scalability issues that blockchain technologies are facing<ref>{{cite web |last1=Teng |first1=Angela |title=Experts: “Ethereum killer” needs to work on its governance issues or risk losing users |url=https://www.techinasia.com/eos-at-risk |website=Tech in Asia |publisher=Tech in Asia |accessdate=16 July 2018}}</ref>. Using the same beliefs, he convinced a project to use EOS, led and advise it to become the World's First Initial Exchange Offering (IEO) on [[EOS]]-based Decentralized Exchange.<ref>{{cite web |title=BeFull will be heading to the Southeast Asia market, Singapore to launch another IEO with Biki Exchange to cater to the strong demand from the communities. |url=https://finance.yahoo.com/news/befull-completed-worlds-first-ieo-190300973.html |website=Yahoo Finance |publisher=Yahoo |accessdate=27 May 2019}}</ref> All tokens were sold off within minutes. 
 
 
-== References ==
-{{Reflist|30em}}
-
-==Notes==
-{{reflist|1}}
-
-{{DEFAULTSORT:Lian, Anndy}}
-[[Category:1979 births]]
-[[Category:Living people]]
-[[Category:Singapore Institute of International Affairs]]
-[[Category:Singapore Business Federation]]
-[[Category:University of Wales]]
-[[Category:Singapore Polytechnic]]
-[[Category:Edith Cowan University]]
-[[Category:Linfinity]]
-[[Category:Asian Productivity Organisation]]
-[[Category:Kyobo]]
-[[Category:People associated with cryptocurrency]]
-[[Category:People associated with blockchain]]
-[[Category:Singapore Armed Forces]]
