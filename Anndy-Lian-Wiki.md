@@ -1,3 +1,5 @@
+![](https://anndy.com/wp-content/uploads/2019/01/LINFINITY-CEO-Anndy-Lian-at-the-product-demonstration-1-scaled.jpg)
+
 Anndy Lian is a Singaporean entrepreneur known for his work in the blockchain technology industry in Asia.
 
 == Education ==
