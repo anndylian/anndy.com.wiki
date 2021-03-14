@@ -1,24 +1,3 @@
-{{Infobox person
-| name                      = Anndy Lian
-| image                     = Anndy Lian Roundtable Discussion in South Korea.png
-| image_size                = 
-| alt                       = 
-| caption                   = Anndy Lian in 2018
-| birth_name                = 
-| other_names               =
-| birth_place               = Singapore
-| death_date                = 
-| death_place               = 
-| alma_mater                =  
-| occupation                = [[Entrepreneur]]<br>Blockchain Adviser of the Asian Productivity Organization <br>Book Author of Blockchain Revolution 2030, published by Kyobo Books
-| years_active              = Business: 1999–present
-| website                   = www.anndy.com 
-| residence                 = Singapore
-| known_for                 = Blockchain and cryptocurrency work
-| organization              = Asian Productivity Organisation
-| citizenship               = Singaporean
-}}
-
 Anndy Lian is a Singaporean entrepreneur known for his work in the blockchain technology industry in Asia.
 
 == Education ==
